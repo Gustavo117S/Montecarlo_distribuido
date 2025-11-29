@@ -1,0 +1,7 @@
+{
+  "variables": {
+    "x": {"distribution": "uniform", "params": [0, 10]},
+    "y": {"distribution": "normal", "params": [5, 2]}
+  },
+  "function": "lambda x, y: x**2 + y**2"
+}
